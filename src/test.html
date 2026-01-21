@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Background - Two Layers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="w-screen h-screen overflow-hidden relative bg-white">
+    <div class="w-full h-full relative overflow-hidden">
+        <!-- Black shape - now in orange's position -->
+        <div class="absolute top-0 left-0 w-full h-full bg-[#2a2a2a] z-[2]" style="clip-path: polygon(100% 80%, 0 100%, 0 0, 100% 0);"></div>
+        
+        <!-- Orange rectangle - now in black's position -->
+        <div class="absolute top-0 right-0 w-full h-full bg-[#ff6347] z-[1]" style="clip-path: polygon(0 50%, 100% 100%, 100% 0, 0 0);"></div>
+
+        <div class="absolute top-0 left-0 w-full h-full bg-gray-200 z-[3]" style="clip-path: polygon(100% 80%, 0 100%, 0 0, 100% 0);"></div>
+    </div>
+</body>
+</html>

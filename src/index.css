@@ -1,0 +1,21 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* Tailwind v4 custom theme variables */
+@theme {
+  --font-heading: "Sarabun", sans-serif;
+  --font-body: "Roboto", sans-serif;
+
+  --color-dark: #1f1f1f;
+  --color-dark2: #151515;
+  --color-orange: #ff5722;
+  --color-orangelight: #ff7043;
+  --color-graytext: #cccccc;
+}
+
+/* Optional global defaults */
+body {
+  background-color: var(--color-dark);
+  color: white;
+  font-family: sans-serif;
+}
