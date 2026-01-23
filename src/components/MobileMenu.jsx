@@ -9,7 +9,7 @@ export default function MobileMenu({ isOpen, onClose }) {
     const element = document.getElementById(sectionId);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      onClose(); 
+      onClose(); // Close menu after clicking
     }
   };
   
@@ -41,9 +41,6 @@ export default function MobileMenu({ isOpen, onClose }) {
         </button>
         <button onClick={() => scrollToSection('service')} className="px-6 py-6 text-center text-gray-900 font-medium text-lg md:text-xl md:py-8">
           SERVICE
-        </button>
-        <button onClick={() => scrollToSection('contact')} className="px-6 py-6 text-center text-gray-900 font-medium text-lg md:text-xl md:py-8">
-          CONTACT US
         </button>
         
         {/* Features Dropdown */}
@@ -77,7 +74,7 @@ export default function MobileMenu({ isOpen, onClose }) {
       
       {/* Contact Button */}
       <div className="fixed bottom-0 left-0 right-0 p-4 bg-white border-t border-gray-200 md:px-8 md:py-6">
-        <button className="w-full bg-red-500 text-white py-4 rounded font-medium text-lg md:text-xl md:py-5">
+        <button onClick={() => scrollToSection('contact')} className="w-full bg-red-500 text-white py-4 rounded font-medium text-lg md:text-xl md:py-5">
           CONTACT US
         </button>
       </div>

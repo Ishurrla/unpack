@@ -35,10 +35,7 @@ export default function Header({ onMenuOpen }) {
         <button onClick={() => scrollToSection('service')} className="text-white font-medium text-sm hover:text-red-500 transition-colors">
           SERVICE
         </button>
-        <button onClick={() => scrollToSection('contact')} className="text-white font-medium text-sm hover:text-red-500 transition-colors">
-          CONTACT US
-        </button>
-
+        
         {/* Features Dropdown */}
         <div className="relative group">
           <button className="text-white font-medium text-sm hover:text-red-500 transition-colors flex items-center gap-1">
@@ -62,7 +59,7 @@ export default function Header({ onMenuOpen }) {
       </nav>
       
       {/* Desktop Contact Button */}
-      <button className="hidden lg:block bg-red-500 text-white px-6 py-3 font-medium text-sm hover:bg-red-600 transition-colors">
+      <button onClick={() => scrollToSection('contact')} className="hidden lg:block bg-red-500 text-white px-6 py-3 font-medium text-sm hover:bg-red-600 transition-colors">
         CONTACT US
       </button>
     </header>
