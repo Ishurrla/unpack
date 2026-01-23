@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import Header from './components/Header';
 import MobileMenu from './components/MobileMenu';
 import Hero from './components/Hero';
-import PromoCard from './components/Promocard';
+import PromoCard from './components/PromoCard';
 import AboutUs from './components/AboutUs';
 import Services from './components/Services';
 import OurExperience from './components/OurExperience';
