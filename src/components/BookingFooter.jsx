@@ -4,7 +4,7 @@ import logo from '../assets/images/Unpack logo.svg';
 
 export default function BookingFooter() {
   return (
-    <section className="relative bg-white overflow-hidden">
+    <section id="contact" className="relative bg-white overflow-hidden">
       {/* Geometric Background */}
       <div className="absolute inset-0">
         {/* Orange rectangle */}

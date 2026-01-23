@@ -35,7 +35,10 @@ export default function Header({ onMenuOpen }) {
         <button onClick={() => scrollToSection('service')} className="text-white font-medium text-sm hover:text-red-500 transition-colors">
           SERVICE
         </button>
-        
+        <button onClick={() => scrollToSection('contact')} className="text-white font-medium text-sm hover:text-red-500 transition-colors">
+          CONTACT US
+        </button>
+
         {/* Features Dropdown */}
         <div className="relative group">
           <button className="text-white font-medium text-sm hover:text-red-500 transition-colors flex items-center gap-1">

@@ -42,6 +42,9 @@ export default function MobileMenu({ isOpen, onClose }) {
         <button onClick={() => scrollToSection('service')} className="px-6 py-6 text-center text-gray-900 font-medium text-lg md:text-xl md:py-8">
           SERVICE
         </button>
+        <button onClick={() => scrollToSection('contact')} className="px-6 py-6 text-center text-gray-900 font-medium text-lg md:text-xl md:py-8">
+          CONTACT US
+        </button>
         
         {/* Features Dropdown */}
         <div>
