@@ -9,7 +9,7 @@ import testiimg from '../assets/images/Testi-Image 1.jpg';
 
 export default function Blog() {
   return (
-    <section className="px-5 py-16 bg-white md:px-8 md:py-20 lg:px-16 lg:py-28">
+    <section id="blog" className="px-5 py-16 bg-white md:px-8 md:py-20 lg:px-16 lg:py-28">
       <div className="max-w-6xl mx-auto lg:max-w-7xl xl:max-w-[1400px]">
         {/* Header */}
         <div className="flex items-start justify-between mb-8 md:mb-12 lg:mb-16 xl:mb-20">
@@ -23,7 +23,7 @@ export default function Blog() {
               <span className="text-red-500">UPDATED</span>
             </h2>
           </div>
-          <button className="flex items-center gap-2 xl:gap-3 text-gray-900 text-xs font-bold hover:text-red-500 transition-colors mt-8 md:text-sm lg:text-base xl:text-lg">
+          <button className="flex items-center gap-2 xl:gap-3 text-gray-900 text-xs font-semibold hover:text-red-500 transition-colors mt-8 md:text-sm lg:text-base xl:text-lg">
             DISCOVER NEWS
             <div className="bg-gray-100 rounded-full p-2 md:p-2.5 lg:p-3 xl:p-3.5">
               <ChevronRight size={16} className="md:w-5 md:h-5 lg:w-6 lg:h-6 xl:w-7 xl:h-7 text-gray-600" />

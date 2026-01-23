@@ -5,6 +5,14 @@ import logo from '../assets/images/Unpack logo.svg';
 export default function MobileMenu({ isOpen, onClose }) {
   const [featuresOpen, setFeaturesOpen] = useState(false);
   
+  const scrollToSection = (sectionId) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      onClose(); 
+    }
+  };
+  
   if (!isOpen) return null;
   
   return (
@@ -25,15 +33,15 @@ export default function MobileMenu({ isOpen, onClose }) {
       
       {/* Menu Items */}
       <nav className="flex flex-col py-8 md:py-12">
-        <a href="#home" className="px-6 py-6 text-center text-red-500 font-medium text-lg md:text-xl md:py-8">
+        <button onClick={() => scrollToSection('home')} className="px-6 py-6 text-center text-red-500 font-medium text-lg md:text-xl md:py-8">
           HOME
-        </a>
-        <a href="#about" className="px-6 py-6 text-center text-gray-900 font-medium text-lg md:text-xl md:py-8">
+        </button>
+        <button onClick={() => scrollToSection('about')} className="px-6 py-6 text-center text-gray-900 font-medium text-lg md:text-xl md:py-8">
           ABOUT US
-        </a>
-        <a href="#service" className="px-6 py-6 text-center text-gray-900 font-medium text-lg md:text-xl md:py-8">
+        </button>
+        <button onClick={() => scrollToSection('service')} className="px-6 py-6 text-center text-gray-900 font-medium text-lg md:text-xl md:py-8">
           SERVICE
-        </a>
+        </button>
         
         {/* Features Dropdown */}
         <div>
@@ -59,9 +67,9 @@ export default function MobileMenu({ isOpen, onClose }) {
           )}
         </div>
         
-        <a href="#blog" className="px-6 py-6 text-center text-gray-900 font-medium text-lg md:text-xl md:py-8">
+        <button onClick={() => scrollToSection('blog')} className="px-6 py-6 text-center text-gray-900 font-medium text-lg md:text-xl md:py-8">
           BLOG
-        </a>
+        </button>
       </nav>
       
       {/* Contact Button */}

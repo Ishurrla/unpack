@@ -3,7 +3,7 @@ import serviceimg from '../assets/images/Mask-group 3.svg';
 
 export default function Services() {
   return (
-    <section className="relative px-5 py-16 md:px-8 md:py-20 lg:px-16 lg:py-28">
+    <section id="service" className="relative px-5 py-16 md:px-8 md:py-20 lg:px-16 lg:py-28">
       {/* Background image */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-gray-800" 

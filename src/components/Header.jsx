@@ -3,6 +3,13 @@ import { X, Menu, ChevronDown } from 'lucide-react';
 import logo from '../assets/images/Unpack logo.svg';
 
 export default function Header({ onMenuOpen }) {
+  const scrollToSection = (sectionId) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <header className="bg-gray-900 text-white p-5 flex items-center justify-between lg:px-8 lg:py-6">
       <div className="flex items-center gap-3">
@@ -19,15 +26,15 @@ export default function Header({ onMenuOpen }) {
       
       {/* Desktop Navigation */}
       <nav className="hidden lg:flex lg:items-center lg:gap-8">
-        <a href="#home" className="text-red-500 font-medium text-sm hover:text-red-400 transition-colors">
+        <button onClick={() => scrollToSection('home')} className="text-red-500 font-medium text-sm hover:text-red-400 transition-colors">
           HOME
-        </a>
-        <a href="#about" className="text-white font-medium text-sm hover:text-red-500 transition-colors">
+        </button>
+        <button onClick={() => scrollToSection('about')} className="text-white font-medium text-sm hover:text-red-500 transition-colors">
           ABOUT US
-        </a>
-        <a href="#service" className="text-white font-medium text-sm hover:text-red-500 transition-colors">
+        </button>
+        <button onClick={() => scrollToSection('service')} className="text-white font-medium text-sm hover:text-red-500 transition-colors">
           SERVICE
-        </a>
+        </button>
         
         {/* Features Dropdown */}
         <div className="relative group">
@@ -46,9 +53,9 @@ export default function Header({ onMenuOpen }) {
           </div>
         </div>
         
-        <a href="#blog" className="text-white font-medium text-sm hover:text-red-500 transition-colors">
+        <button onClick={() => scrollToSection('blog')} className="text-white font-medium text-sm hover:text-red-500 transition-colors">
           BLOG
-        </a>
+        </button>
       </nav>
       
       {/* Desktop Contact Button */}

@@ -3,7 +3,7 @@ import aboutusimg from '../assets/images/about.svg';
 
 export default function AboutUs() {
   return (
-    <section className="px-5 py-16 md:px-8 md:py-20 lg:px-16 lg:py-24">
+    <section id="about" className="px-5 py-16 md:px-8 md:py-20 lg:px-16 lg:py-24">
       <div className="max-w-6xl mx-auto lg:max-w-7xl">
         <div className="md:flex md:gap-12 md:items-center lg:gap-16">
           {/* Image with experience badge */}
