@@ -36,11 +36,11 @@ export default function Header({ onMenuOpen }) {
             <ChevronDown size={16} className="group-hover:rotate-180 transition-transform" />
           </button>
           {/* Dropdown menu - appears on hover */}
-          <div className="absolute top-full left-0 mt-2 bg-white shadow-lg rounded opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all min-w-[150px]">
-            <a href="#faq" className="block px-4 py-3 text-gray-700 text-sm hover:bg-gray-100 hover:text-red-500">
+          <div className="absolute top-full left-0 mt-2 bg-white shadow-lg rounded opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 min-w-[150px] z-50">
+            <a href="#faq" className="block px-4 py-3 text-gray-700 text-sm hover:bg-gray-100 hover:text-red-500 transition-colors">
               FAQ
             </a>
-            <a href="#404" className="block px-4 py-3 text-gray-700 text-sm hover:bg-gray-100 hover:text-red-500">
+            <a href="#404" className="block px-4 py-3 text-gray-700 text-sm hover:bg-gray-100 hover:text-red-500 transition-colors">
               404 PAGE
             </a>
           </div>

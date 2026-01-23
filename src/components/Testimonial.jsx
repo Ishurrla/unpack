@@ -199,7 +199,7 @@ export default function Testimonials() {
 
         {/* Desktop Layout - Two testimonials side by side */}
         <div className="hidden lg:block relative">
-          <div className="flex items-center gap-8 xl:gap-12 2xl:gap-16">
+          <div className="flex items-end gap-8 xl:gap-12 2xl:gap-16">
             {/* Background Image - Left side */}
             <div className="w-1/3 flex-shrink-0 xl:w-[35%] 2xl:w-[33%]">
               <img 
@@ -210,7 +210,7 @@ export default function Testimonials() {
             </div>
 
             {/* Testimonials Container */}
-            <div className="relative -ml-16 xl:-ml-20 2xl:-ml-24 bg-gray-100 flex-1 max-w-3xl xl:max-w-4xl 2xl:max-w-5xl z-10 mt-60 xl:mt-24 2xl:mt-32 lg:py-8 xl:py-12 2xl:py-16">
+            <div className="relative -ml-16 xl:-ml-20 2xl:-ml-24 bg-gray-100 flex-1 max-w-3xl xl:max-w-4xl 2xl:max-w-5xl z-10 lg:py-8 xl:py-12 2xl:py-16">
               {/* Navigation Arrows */}
               <button
                 onClick={prevSlide}

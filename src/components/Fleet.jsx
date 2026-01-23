@@ -25,18 +25,18 @@ export default function Fleet() {
       <div className="relative px-5 py-14 z-10 md:hidden">
         <div className="max-w-md mx-auto">
           {/* First line of text */}
-          <h2 className="text-2xl font-semibold text-white leading-tight -mb-6">
+          <h2 className="text-2xl font-semibold text-white leading-tight -mb-2">
             OUR FLEET IS READY TO SHIP
           </h2>
           
-          <div className="flex items-end justify-between gap-4">
+          <div className="flex items-end justify-between gap-3">
             {/* Second line of text and button */}
-            <div>
-              <h2 className="text-2xl font-semibold text-red-500 leading-tight -mb-16">
+            <div className="flex-1">
+              <h2 className="text-2xl font-semibold text-red-500 leading-tight mb-2">
                 WORLDWIDE
               </h2>
               
-              <button className="flex items-center gap-3 text-white hover:text-red-400 transition-colors mt-16 -mb-2">
+              <button className="flex items-center gap-3 text-white hover:text-red-400 transition-colors">
                 <span className="text-sm font-semibold">CALL US NOW</span>
                 <div className="bg-red-500 rounded-full p-2">
                   <ChevronRight size={16} strokeWidth={3} />
@@ -45,7 +45,7 @@ export default function Fleet() {
             </div>
             
             {/* Delivery man - small, at bottom */}
-            <div className="w-34 -mb-14 -mt-2 flex-shrink-0">
+            <div className="w-28 -mb-14 flex-shrink-0">
               <img 
                 src={deliveryman}
                 alt="Delivery man"

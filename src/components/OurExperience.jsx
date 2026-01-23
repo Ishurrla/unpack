@@ -6,7 +6,7 @@ export default function OurExperience() {
     <section className="px-5 py-16 md:px-8 md:py-20 lg:px-16 lg:py-28">
       <div className="max-w-6xl mx-auto lg:max-w-7xl xl:max-w-[1400px]">
         {/* Header - Mobile/Tablet only */}
-        <div className="text-center mb-12 md:text-left md:mb-16 lg:hidden">
+        <div className="text-center mb-12 md:text-left md:-mb-12 lg:hidden">
           <div className="flex items-center justify-center gap-3 mb-4 md:justify-start md:mb-5">
             <div className="w-12 h-px bg-red-500 md:w-16"></div>
             <h3 className="text-red-500 text-xs font-medium tracking-widest md:text-sm">OUR EXPERIENCE</h3>
@@ -17,12 +17,12 @@ export default function OurExperience() {
           </h2>
         </div>
 
-        <div className="md:flex md:gap-12 md:items-start lg:gap-16 xl:gap-20">
+        <div className="md:flex md:gap-12 md:items-end lg:items-end lg:gap-16 xl:gap-20">
           {/* Stats column with header */}
-          <div className="md:flex-1 mt-24">
+          <div className="md:flex-1">
             {/* Header - Desktop only, aligned with stats */}
-            <div className="hidden lg:block lg:mb-12 xl:mb-16 lg:text-right">
-              <div className="flex items-center justify-end gap-3 mb-6 xl:mb-8">
+            <div className="hidden lg:block lg:mb-6 xl:mb-16 lg:text-right">
+              <div className="flex items-center justify-end gap-3 mb-4 xl:mb-8">
                 <h3 className="text-red-500 text-base xl:text-lg font-medium tracking-widest">OUR EXPERIENCE</h3>
                 <div className="w-20 xl:w-24 h-px bg-red-500"></div>
               </div>
@@ -33,7 +33,7 @@ export default function OurExperience() {
             </div>
 
             {/* Stats bars */}
-            <div className="space-y-6 mb-12 md:mb-0 md:space-y-8 lg:space-y-10 xl:space-y-12">
+            <div className="space-y-6 mb-12 md:mb-0 md:space-y-6 lg:space-y-6 xl:space-y-12">
               {/* Warehousing */}
               <div className="flex items-center gap-4 md:gap-6 lg:gap-8 xl:gap-10">
                 <div className="w-12 h-12 flex-shrink-0 md:w-14 md:h-14 lg:w-16 lg:h-16 xl:w-20 xl:h-20">
@@ -124,7 +124,7 @@ export default function OurExperience() {
           </div>
 
           {/* Image - Tablet */}
-          <div className="hidden md:block lg:hidden rounded-lg overflow-hidden md:flex-1 min-h-[400px] -mt-24">
+          <div className="hidden md:block lg:hidden rounded-lg overflow-hidden md:flex-1 max-h-[600px]">
             <img 
               src={experienceimg}
               alt="Team member" 
@@ -133,7 +133,7 @@ export default function OurExperience() {
           </div>
 
           {/* Image - Desktop */}
-          <div className="hidden lg:block rounded-lg overflow-hidden lg:flex-1 lg:max-h-[700px] lg:mt-40 xl:max-h-[800px] xl:mt-0">
+          <div className="hidden lg:block rounded-lg overflow-hidden lg:flex-1 lg:max-h-[700px] xl:max-h-[800px]">
             <img 
               src={experienceimg}
               alt="Team member" 
