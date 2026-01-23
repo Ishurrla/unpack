@@ -55,7 +55,7 @@ export default function MobileMenu({ isOpen, onClose }) {
               className={`transition-transform md:w-6 md:h-6 ${featuresOpen ? 'rotate-180' : ''}`}
             />
           </button>
-          {featuresOpen && (
+          {/*{featuresOpen && (
             <div className="bg-gray-50">
               <a href="#faq" className="block px-6 py-4 text-center text-gray-400 text-base md:text-lg md:py-6">
                 FAQ
@@ -64,7 +64,7 @@ export default function MobileMenu({ isOpen, onClose }) {
                 404 PAGE
               </a>
             </div>
-          )}
+          )}*/}
         </div>
         
         <button onClick={() => scrollToSection('blog')} className="px-6 py-6 text-center text-gray-900 font-medium text-lg md:text-xl md:py-8">
